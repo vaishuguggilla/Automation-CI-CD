@@ -1,0 +1,8 @@
+vaishu/pageObjects/CheckOutPage.class
+vaishu/pageObjects/ProductCatalogue.class
+vaishu/pageObjects/LandingPage.class
+vaishu/pageObjects/CartPage.class
+vaishu/AbstractCompenents/OrderPage.class
+vaishu/pageObjects/ConfirmationPage.class
+vaishu/AbstractCompenents/AbstractCompenent.class
+vaishu/resources/ExtentReporterNG.class
